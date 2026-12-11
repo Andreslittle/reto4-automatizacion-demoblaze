@@ -7,3 +7,4 @@ cypress-bdd/reports/
 cypress-bdd/cypress/downloads/
 .DS_Store
 *.zip
+entrega/
