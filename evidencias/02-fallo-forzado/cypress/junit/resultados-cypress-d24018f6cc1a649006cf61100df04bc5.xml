@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="40.329" tests="1" failures="1">
+  <testsuite name="Root Suite" timestamp="2026-12-11T00:31:12" tests="0" file="cypress/e2e/features/categorias.feature" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Navegación por categorías de productos" timestamp="2026-12-11T00:31:12" tests="1" time="40.328" failures="1">
+    <testcase name="Navegación por categorías de productos Filtrar el catálogo por la categoría Laptops" time="0.000" classname="Filtrar el catálogo por la categoría Laptops">
+      <failure message="Timed out retrying after 30000ms: expected [ Array(6) ] to deeply equal [ Array(7) ]" type="AssertionError"><![CDATA[AssertionError: Timed out retrying after 30000ms: expected [ Array(6) ] to deeply equal [ Array(7) ]
+    at Context.eval (https://www.demoblaze.com/__cypress/tests?p=cypress/e2e/features/categorias.feature:13604:43)
+    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:99678:17)
+    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1364:23)
+    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:3872:29)
+
+      + expected - actual
+
+       [ '2017 Dell 15.6 Inch',
+         'Dell i7 8gb',
+         'MacBook Pro',
+         'MacBook air',
+      +  'Producto inexistente [FALLO FORZADO]',
+         'Sony vaio i5',
+         'Sony vaio i7' ]
+      ]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>

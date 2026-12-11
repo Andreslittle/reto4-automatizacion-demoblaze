@@ -1,0 +1,296 @@
+[
+  {
+    "description": "  Como cliente de la tienda Demoblaze\n  Quiero filtrar el catálogo por categoría\n  Para encontrar rápidamente el tipo de producto que necesito",
+    "elements": [
+      {
+        "description": "",
+        "id": "navegación-por-categorías-de-productos;filtrar-el-catálogo-por-la-categoría-laptops",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Filtrar el catálogo por la categoría Laptops",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 5853000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que el usuario se encuentra en la página principal de Demoblaze",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3880000000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "el usuario selecciona la categoría \"Laptops\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 5000000
+            },
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "producto"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Sony vaio i5"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Sony vaio i7"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "MacBook air"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Dell i7 8gb"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "2017 Dell 15.6 Inch"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "MacBook Pro"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "el catálogo muestra únicamente los siguientes productos:",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 6000000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "el catálogo no muestra el producto \"Samsung galaxy s6\"",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@cypress",
+            "line": 1
+          },
+          {
+            "name": "@categorias",
+            "line": 1
+          },
+          {
+            "name": "@flujo-principal",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "navegación-por-categorías-de-productos",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Navegación por categorías de productos",
+    "tags": [
+      {
+        "name": "@cypress",
+        "line": 1
+      },
+      {
+        "name": "@categorias",
+        "line": 1
+      },
+      {
+        "name": "@flujo-principal",
+        "line": 1
+      }
+    ],
+    "uri": "cypress/e2e/features/categorias.feature"
+  },
+  {
+    "description": "  Como cliente de la tienda Demoblaze\n  Quiero completar la compra de los productos de mi carrito\n  Para recibir la confirmación de mi pedido",
+    "elements": [
+      {
+        "description": "",
+        "id": "proceso-de-compra;compra-exitosa-de-un-producto-desde-el-carrito",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Compra exitosa de un producto desde el carrito",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4467000000
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que el usuario se encuentra en la página principal de Demoblaze",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 9230000000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "el usuario agrega el producto \"Nokia lumia 1520\" al carrito",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 12124000000
+            },
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "nombre",
+                      "Cliente Reto 4"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "pais",
+                      "Colombia"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "ciudad",
+                      "Medellin"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "tarjeta",
+                      "4111111111111111"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "mes",
+                      "12"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "anio",
+                      "2027"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "When ",
+            "line": 10,
+            "name": "el usuario realiza el pedido con los siguientes datos:",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 12000000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "el sistema muestra el mensaje \"Thank you for your purchase!\"",
+            "match": {
+              "location": "not available:0"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 8000000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "el comprobante muestra el monto \"820 USD\" y el nombre \"Cliente Reto 4\"",
+            "match": {
+              "location": "not available:0"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@cypress",
+            "line": 1
+          },
+          {
+            "name": "@compra",
+            "line": 1
+          },
+          {
+            "name": "@flujo-principal",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "proceso-de-compra",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Proceso de compra",
+    "tags": [
+      {
+        "name": "@cypress",
+        "line": 1
+      },
+      {
+        "name": "@compra",
+        "line": 1
+      },
+      {
+        "name": "@flujo-principal",
+        "line": 1
+      }
+    ],
+    "uri": "cypress/e2e/features/compra.feature"
+  }
+]

@@ -1,0 +1,112 @@
+<testsuites id="" name="" tests="2" failures="2" skipped="0" errors="0" time="125.95662399999999">
+<testsuite name="features/carrito.feature.spec.js" timestamp="2026-12-11T00:34:01.362Z" hostname="chromium" tests="1" failures="1" skipped="0" time="74.045" errors="0">
+<testcase name="Gestión del carrito de compras › Agregar un producto al carrito y luego eliminarlo" classname="features/carrito.feature.spec.js" time="74.045">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/features-carrito.feature-G-1aeb3--carrito-y-luego-eliminarlo-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|../test-results/features-carrito.feature-G-1aeb3--carrito-y-luego-eliminarlo-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/features-carrito.feature-G-1aeb3--carrito-y-luego-eliminarlo-chromium/error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveText(expected) failed" type="expect.toHaveText">
+<![CDATA[  [chromium] › features/carrito.feature.spec.js:6:3 › Gestión del carrito de compras › Agregar un producto al carrito y luego eliminarlo @playwright @carrito @critico › And el carrito contiene el producto "Samsung galaxy s6" con precio "360" 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  locator('#tbodyid tr').filter({ hasText: 'Samsung galaxy s6' }).locator('td').nth(2)
+    Expected: "360 [FALLO FORZADO]"
+    Received: "360"
+    Timeout:  30000ms
+
+    Call log:
+      - Expect "toHaveText" locator('#tbodyid tr').filter({ hasText: 'Samsung galaxy s6' }).locator('td').nth(2) with timeout 30000ms
+      - waiting for locator('#tbodyid tr').filter({ hasText: 'Samsung galaxy s6' }).locator('td').nth(2)
+        64 × locator resolved to <td>360</td>
+           - unexpected value "360"
+
+
+       at ../steps/carrito.steps.js:17
+
+      15 |   await carritoPage.abrir(homePage.linkCarrito);
+      16 |   await expect(carritoPage.filaProducto(producto)).toHaveCount(1);
+    > 17 |   await expect(carritoPage.precioProducto(producto)).toHaveText(esperado(precio));
+         |                                                      ^
+      18 |   await expect(carritoPage.total).toHaveText(precio);
+      19 | });
+      20 |
+        at Object.<anonymous> (/Users/atorres/Desktop/programacion/5 curso automati/playwright-bdd/steps/carrito.steps.js:17:54)
+        at /Users/atorres/Desktop/programacion/5 curso automati/playwright-bdd/.features-gen/features/carrito.feature.spec.js:10:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../reports/test-results/features-carrito.feature-G-1aeb3--carrito-y-luego-eliminarlo-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../reports/test-results/features-carrito.feature-G-1aeb3--carrito-y-luego-eliminarlo-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../reports/test-results/features-carrito.feature-G-1aeb3--carrito-y-luego-eliminarlo-chromium/error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="features/login.feature.spec.js" timestamp="2026-12-11T00:34:01.362Z" hostname="chromium" tests="1" failures="1" skipped="0" time="50.774" errors="0">
+<testcase name="Inicio de sesión en Demoblaze › Inicio de sesión exitoso con un usuario recién registrado" classname="features/login.feature.spec.js" time="50.774">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/features-login.feature-Ini-03c3a-n-usuario-recién-registrado-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|../test-results/features-login.feature-Ini-03c3a-n-usuario-recién-registrado-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/features-login.feature-Ini-03c3a-n-usuario-recién-registrado-chromium/error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveText(expected) failed" type="expect.toHaveText">
+<![CDATA[  [chromium] › features/login.feature.spec.js:6:3 › Inicio de sesión en Demoblaze › Inicio de sesión exitoso con un usuario recién registrado @playwright @login @critico › Then la barra de navegación muestra el mensaje de bienvenida con su nombre de usuario 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  locator('#nameofuser')
+    Expected: "Welcome reto4_1796949322236 [FALLO FORZADO]"
+    Received: "Welcome reto4_1796949322236"
+    Timeout:  30000ms
+
+    Call log:
+      - Expect "toHaveText" locator('#nameofuser') with timeout 30000ms
+      - waiting for locator('#nameofuser')
+        - waiting for "https://www.demoblaze.com/index.html" navigation to finish...
+        - navigated to "https://www.demoblaze.com/index.html"
+        5 × locator resolved to <a href="#" id="nameofuser" class="nav-link"></a>
+          - unexpected value ""
+        58 × locator resolved to <a href="#" id="nameofuser" class="nav-link">Welcome reto4_1796949322236</a>
+           - unexpected value "Welcome reto4_1796949322236"
+
+
+       at ../steps/login.steps.js:18
+
+      16 |
+      17 | Then('la barra de navegación muestra el mensaje de bienvenida con su nombre de usuario', async ({ homePage, ctx }) => {
+    > 18 |   await expect(homePage.usuarioLogueado).toHaveText(esperado(`Welcome ${ctx.usuario}`));
+         |                                          ^
+      19 | });
+      20 |
+      21 | Then('la opción {string} está disponible', async ({ homePage }, opcion) => {
+        at Object.<anonymous> (/Users/atorres/Desktop/programacion/5 curso automati/playwright-bdd/steps/login.steps.js:18:42)
+        at /Users/atorres/Desktop/programacion/5 curso automati/playwright-bdd/.features-gen/features/login.feature.spec.js:10:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../reports/test-results/features-login.feature-Ini-03c3a-n-usuario-recién-registrado-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../reports/test-results/features-login.feature-Ini-03c3a-n-usuario-recién-registrado-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../reports/test-results/features-login.feature-Ini-03c3a-n-usuario-recién-registrado-chromium/error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

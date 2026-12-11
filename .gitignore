@@ -1,0 +1,8 @@
+node_modules/
+.npm-cache/
+# Reportes generados en cada ejecución (las evidencias versionadas están en /evidencias)
+playwright-bdd/reports/
+playwright-bdd/.features-gen/
+cypress-bdd/reports/
+cypress-bdd/cypress/downloads/
+.DS_Store

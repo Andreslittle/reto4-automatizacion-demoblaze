@@ -1,0 +1,242 @@
+[
+  {
+    "description": "  Como cliente de la tienda Demoblaze\n  Quiero agregar y eliminar productos del carrito\n  Para controlar los artículos que voy a comprar",
+    "elements": [
+      {
+        "description": "",
+        "id": "gestión-del-carrito-de-compras;agregar-un-producto-al-carrito-y-luego-eliminarlo",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Agregar un producto al carrito y luego eliminarlo",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que el usuario se encuentra en la página principal de Demoblaze",
+            "result": {
+              "status": "passed",
+              "duration": 5820000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "el usuario agrega el producto \"Samsung galaxy s6\" al carrito",
+            "result": {
+              "status": "passed",
+              "duration": 18323000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "el sistema confirma la acción con la alerta \"Product added\"",
+            "result": {
+              "status": "passed",
+              "duration": 1000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "el carrito contiene el producto \"Samsung galaxy s6\" con precio \"360\"",
+            "result": {
+              "status": "failed",
+              "duration": 48382000000,
+              "error_message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  locator('#tbodyid tr').filter({ hasText: 'Samsung galaxy s6' }).locator('td').nth(2)\nExpected: \"360 [FALLO FORZADO]\"\nReceived: \"360\"\nTimeout:  30000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#tbodyid tr').filter({ hasText: 'Samsung galaxy s6' }).locator('td').nth(2) with timeout 30000ms\n  - waiting for locator('#tbodyid tr').filter({ hasText: 'Samsung galaxy s6' }).locator('td').nth(2)\n    64 × locator resolved to <td>360</td>\n       - unexpected value \"360\"\n\n   at ../steps/carrito.steps.js:17\n\n  15 |   await carritoPage.abrir(homePage.linkCarrito);\n  16 |   await expect(carritoPage.filaProducto(producto)).toHaveCount(1);\n> 17 |   await expect(carritoPage.precioProducto(producto)).toHaveText(esperado(precio));\n     |                                                      ^\n  18 |   await expect(carritoPage.total).toHaveText(precio);\n  19 | });\n  20 |\n\n    at Object.<anonymous> (/Users/atorres/Desktop/programacion/5 curso automati/playwright-bdd/steps/carrito.steps.js:17:54)\n    at /Users/atorres/Desktop/programacion/5 curso automati/playwright-bdd/.features-gen/features/carrito.feature.spec.js:10:5"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "el usuario elimina el producto \"Samsung galaxy s6\" del carrito",
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "el carrito queda vacío",
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1476000000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1401000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@playwright",
+            "line": 1
+          },
+          {
+            "name": "@carrito",
+            "line": 1
+          },
+          {
+            "name": "@critico",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "chromium-›-gestión-del-carrito-de-compras",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Gestión del carrito de compras",
+    "tags": [
+      {
+        "name": "@playwright",
+        "line": 1
+      },
+      {
+        "name": "@carrito",
+        "line": 1
+      },
+      {
+        "name": "@critico",
+        "line": 1
+      }
+    ],
+    "uri": "features/carrito.feature"
+  },
+  {
+    "description": "  Como cliente de la tienda Demoblaze\n  Quiero iniciar sesión con mi cuenta\n  Para realizar mis compras de forma identificada",
+    "elements": [
+      {
+        "description": "",
+        "id": "inicio-de-sesión-en-demoblaze;inicio-de-sesión-exitoso-con-un-usuario-recién-registrado",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Inicio de sesión exitoso con un usuario recién registrado",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que el usuario se encuentra en la página principal de Demoblaze",
+            "result": {
+              "status": "passed",
+              "duration": 5713000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "existe un usuario registrado con la contraseña \"Reto4*Demo\"",
+            "result": {
+              "status": "passed",
+              "duration": 10134000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "el usuario inicia sesión con sus credenciales",
+            "result": {
+              "status": "passed",
+              "duration": 4534000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "la barra de navegación muestra el mensaje de bienvenida con su nombre de usuario",
+            "result": {
+              "status": "failed",
+              "duration": 30010000000,
+              "error_message": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  locator('#nameofuser')\nExpected: \"Welcome reto4_1796949322236 [FALLO FORZADO]\"\nReceived: \"Welcome reto4_1796949322236\"\nTimeout:  30000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#nameofuser') with timeout 30000ms\n  - waiting for locator('#nameofuser')\n    - waiting for \"https://www.demoblaze.com/index.html\" navigation to finish...\n    - navigated to \"https://www.demoblaze.com/index.html\"\n    5 × locator resolved to <a href=\"#\" id=\"nameofuser\" class=\"nav-link\"></a>\n      - unexpected value \"\"\n    58 × locator resolved to <a href=\"#\" id=\"nameofuser\" class=\"nav-link\">Welcome reto4_1796949322236</a>\n       - unexpected value \"Welcome reto4_1796949322236\"\n\n   at ../steps/login.steps.js:18\n\n  16 |\n  17 | Then('la barra de navegación muestra el mensaje de bienvenida con su nombre de usuario', async ({ homePage, ctx }) => {\n> 18 |   await expect(homePage.usuarioLogueado).toHaveText(esperado(`Welcome ${ctx.usuario}`));\n     |                                          ^\n  19 | });\n  20 |\n  21 | Then('la opción {string} está disponible', async ({ homePage }, opcion) => {\n\n    at Object.<anonymous> (/Users/atorres/Desktop/programacion/5 curso automati/playwright-bdd/steps/login.steps.js:18:42)\n    at /Users/atorres/Desktop/programacion/5 curso automati/playwright-bdd/.features-gen/features/login.feature.spec.js:10:5"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "la opción \"Log out\" está disponible",
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 336000000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 258000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@playwright",
+            "line": 1
+          },
+          {
+            "name": "@login",
+            "line": 1
+          },
+          {
+            "name": "@critico",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "chromium-›-inicio-de-sesión-en-demoblaze",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Inicio de sesión en Demoblaze",
+    "tags": [
+      {
+        "name": "@playwright",
+        "line": 1
+      },
+      {
+        "name": "@login",
+        "line": 1
+      },
+      {
+        "name": "@critico",
+        "line": 1
+      }
+    ],
+    "uri": "features/login.feature"
+  }
+]

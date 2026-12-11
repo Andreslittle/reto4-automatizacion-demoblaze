@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="54.954" tests="1" failures="1">
+  <testsuite name="Root Suite" timestamp="2026-12-11T00:31:53" tests="0" file="cypress/e2e/features/compra.feature" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Proceso de compra" timestamp="2026-12-11T00:31:53" tests="1" time="54.953" failures="1">
+    <testcase name="Proceso de compra Compra exitosa de un producto desde el carrito" time="0.000" classname="Compra exitosa de un producto desde el carrito">
+      <failure message="Timed out retrying after 30000ms: expected &apos;&lt;h2&gt;&apos; to have text &apos;Thank you for your purchase! [FALLO FORZADO]&apos;, but the text was &apos;Thank you for your purchase!&apos;" type="AssertionError"><![CDATA[AssertionError: Timed out retrying after 30000ms: expected '<h2>' to have text 'Thank you for your purchase! [FALLO FORZADO]', but the text was 'Thank you for your purchase!'
+    at Context.eval (https://www.demoblaze.com/__cypress/tests?p=cypress/e2e/features/compra.feature:13582:85)
+    at Registry.runStepDefinition (https://www.demoblaze.com/__cypress/tests?p=cypress/e2e/features/compra.feature:9410:48)
+    at Object.fn (https://www.demoblaze.com/__cypress/tests?p=cypress/e2e/features/compra.feature:12641:42)
+    at runStepWithLogGroup (https://www.demoblaze.com/__cypress/tests?p=cypress/e2e/features/compra.feature:11369:29)
+    at Context.eval (https://www.demoblaze.com/__cypress/tests?p=cypress/e2e/features/compra.feature:12634:60)
+    at getRet (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:100302:22)
+    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1364:23)
+    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:3872:29)
+    at Context.thenFn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:100314:66)
+
+      + expected - actual
+
+      -'Thank you for your purchase!'
+      +'Thank you for your purchase! [FALLO FORZADO]'
+      ]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>

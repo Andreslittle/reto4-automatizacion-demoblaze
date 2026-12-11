@@ -1,0 +1,24 @@
+{
+  "name": "demoblaze-cypress-bdd",
+  "version": "1.0.0",
+  "description": "Reto 4 - Automatización Demoblaze con Cypress + BDD (POM)",
+  "scripts": {
+    "pretest": "rm -rf reports",
+    "test": "cypress run --browser electron",
+    "test:fallo": "FORZAR_FALLO=true npm test",
+    "open": "cypress open"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^28.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "cypress": "^16.5.1",
+    "esbuild": "^0.28.2"
+  },
+  "allowScripts": {
+    "cypress@16.5.1": true,
+    "esbuild@0.28.2": true
+  }
+}

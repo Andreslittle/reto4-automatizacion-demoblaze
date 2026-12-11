@@ -1,0 +1,208 @@
+[
+  {
+    "description": "  Como cliente de la tienda Demoblaze\n  Quiero agregar y eliminar productos del carrito\n  Para controlar los artículos que voy a comprar",
+    "elements": [
+      {
+        "description": "",
+        "id": "gestión-del-carrito-de-compras;agregar-un-producto-al-carrito-y-luego-eliminarlo",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Agregar un producto al carrito y luego eliminarlo",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que el usuario se encuentra en la página principal de Demoblaze",
+            "result": {
+              "status": "passed",
+              "duration": 5218000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "el usuario agrega el producto \"Samsung galaxy s6\" al carrito",
+            "result": {
+              "status": "passed",
+              "duration": 16637000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "el sistema confirma la acción con la alerta \"Product added\"",
+            "result": {
+              "status": "passed",
+              "duration": 2000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "el carrito contiene el producto \"Samsung galaxy s6\" con precio \"360\"",
+            "result": {
+              "status": "passed",
+              "duration": 16336000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "el usuario elimina el producto \"Samsung galaxy s6\" del carrito",
+            "result": {
+              "status": "passed",
+              "duration": 8647000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "el carrito queda vacío",
+            "result": {
+              "status": "passed",
+              "duration": 158000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@playwright",
+            "line": 1
+          },
+          {
+            "name": "@carrito",
+            "line": 1
+          },
+          {
+            "name": "@critico",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "chromium-›-gestión-del-carrito-de-compras",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Gestión del carrito de compras",
+    "tags": [
+      {
+        "name": "@playwright",
+        "line": 1
+      },
+      {
+        "name": "@carrito",
+        "line": 1
+      },
+      {
+        "name": "@critico",
+        "line": 1
+      }
+    ],
+    "uri": "features/carrito.feature"
+  },
+  {
+    "description": "  Como cliente de la tienda Demoblaze\n  Quiero iniciar sesión con mi cuenta\n  Para realizar mis compras de forma identificada",
+    "elements": [
+      {
+        "description": "",
+        "id": "inicio-de-sesión-en-demoblaze;inicio-de-sesión-exitoso-con-un-usuario-recién-registrado",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Inicio de sesión exitoso con un usuario recién registrado",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que el usuario se encuentra en la página principal de Demoblaze",
+            "result": {
+              "status": "passed",
+              "duration": 5811000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "existe un usuario registrado con la contraseña \"Reto4*Demo\"",
+            "result": {
+              "status": "passed",
+              "duration": 9912000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "el usuario inicia sesión con sus credenciales",
+            "result": {
+              "status": "passed",
+              "duration": 8632000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "la barra de navegación muestra el mensaje de bienvenida con su nombre de usuario",
+            "result": {
+              "status": "passed",
+              "duration": 9050000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "la opción \"Log out\" está disponible",
+            "result": {
+              "status": "passed",
+              "duration": 10000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@playwright",
+            "line": 1
+          },
+          {
+            "name": "@login",
+            "line": 1
+          },
+          {
+            "name": "@critico",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "chromium-›-inicio-de-sesión-en-demoblaze",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Inicio de sesión en Demoblaze",
+    "tags": [
+      {
+        "name": "@playwright",
+        "line": 1
+      },
+      {
+        "name": "@login",
+        "line": 1
+      },
+      {
+        "name": "@critico",
+        "line": 1
+      }
+    ],
+    "uri": "features/login.feature"
+  }
+]

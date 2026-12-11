@@ -1,0 +1,20 @@
+{
+  "name": "demoblaze-playwright-bdd",
+  "version": "1.0.0",
+  "description": "Reto 4 - Automatización Demoblaze con Playwright + BDD (POM)",
+  "scripts": {
+    "pretest": "rm -rf reports",
+    "bddgen": "bddgen",
+    "test": "bddgen && playwright test",
+    "test:headed": "bddgen && playwright test --headed",
+    "test:fallo": "FORZAR_FALLO=true npm test",
+    "report": "playwright show-report reports/playwright-html"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "playwright-bdd": "^9.2.1"
+  }
+}

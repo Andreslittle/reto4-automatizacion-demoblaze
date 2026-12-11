@@ -1,0 +1,10 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="82.080572">
+<testsuite name="features/carrito.feature.spec.js" timestamp="2026-12-11T00:27:31.794Z" hostname="chromium" tests="1" failures="0" skipped="0" time="47.689" errors="0">
+<testcase name="Gestión del carrito de compras › Agregar un producto al carrito y luego eliminarlo" classname="features/carrito.feature.spec.js" time="47.689">
+</testcase>
+</testsuite>
+<testsuite name="features/login.feature.spec.js" timestamp="2026-12-11T00:27:31.794Z" hostname="chromium" tests="1" failures="0" skipped="0" time="33.749" errors="0">
+<testcase name="Inicio de sesión en Demoblaze › Inicio de sesión exitoso con un usuario recién registrado" classname="features/login.feature.spec.js" time="33.749">
+</testcase>
+</testsuite>
+</testsuites>

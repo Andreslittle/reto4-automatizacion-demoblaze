@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="26.070" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-12-11T00:26:56" tests="0" file="cypress/e2e/features/compra.feature" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Proceso de compra" timestamp="2026-12-11T00:26:56" tests="1" time="26.069" failures="0">
+    <testcase name="Proceso de compra Compra exitosa de un producto desde el carrito" time="26.056" classname="Compra exitosa de un producto desde el carrito">
+    </testcase>
+  </testsuite>
+</testsuites>
