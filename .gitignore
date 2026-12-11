@@ -6,3 +6,4 @@ playwright-bdd/.features-gen/
 cypress-bdd/reports/
 cypress-bdd/cypress/downloads/
 .DS_Store
+*.zip
